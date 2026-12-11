@@ -2,7 +2,7 @@
 layout: project
 title: Boeing 737 Max Ethical Analysis
 description: Boeing 737 Max Ethical Analysis
-technologies: []
+technologies: [Ethical Analysis]
 image: /assets/images/MAX7tug.jpg
 ---
 
