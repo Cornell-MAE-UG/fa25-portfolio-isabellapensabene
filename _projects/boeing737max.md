@@ -1,0 +1,31 @@
+---
+layout: project
+title: Boeing 737 Max Ethical Analysis
+description: Boeing 737 Max Ethical Analysis
+technologies: []
+image: /assets/images/MAX7tug.jpg
+---
+
+# Engineering Ethics: A Holistic Analysis of the Boeing 737 MAX Crisis
+
+The Boeing 737 MAX crisis is an important example of how engineering decisions can have consequences far beyond the technical performance of a product. The two crashes involving Lion Air Flight 610 and Ethiopian Airlines Flight 302 exposed failures in aircraft design, company decision-making, and regulatory oversight. At the center of the incidents was the Maneuvering Characteristics Augmentation System (MCAS), which relied on angle-of-attack sensor information to automatically adjust the aircraft's nose position. Examining this situation through Luegenbiehl's engineering ethics framework demonstrates the importance of prioritizing public safety, maintaining transparency, and holding engineers accountable for their decisions.
+
+Several ethical issues arise from the Boeing 737 MAX crisis. Should Boeing have been transparent with pilots and airlines about the implementation of MCAS? Should engineers have approved a system that relied on a single sensor without sufficient safeguards? Should the FAA have provided more independent oversight of Boeing's certification process? Although all these questions are important, I believe the most significant issue is whether Boeing's certification engineers should have refused to approve MCAS given its potential safety risks. This question is important because engineers have a responsibility to protect the public, even when doing so conflicts with their employer's interests.
+
+The relevant facts demonstrate that the crisis was not simply the result of a technical failure. Boeing faced significant competitive pressure following Airbus's announcement of the A320neo and wanted to develop the 737 MAX quickly while minimizing costs and additional pilot training requirements. During development, MCAS was expanded to operate under additional flight conditions and was designed to rely on input from a single angle-of-attack sensor. Additionally, pilots were not adequately informed about the system. The FAA also delegated significant portions of the certification process to Boeing, creating potential conflicts between company interests and independent safety oversight. These organizational decisions, combined with technical design choices, contributed to the accidents.
+
+An important part of ethical analysis is clarifying value-laden terminology. For example, transparency may mean simply providing technically accurate information to regulators from Boeing's perspective, while pilots and passengers may expect all safety-critical information to be communicated clearly. Similarly, defining a system as safe should mean more than meeting minimum certification requirements. It should also account for foreseeable failures and the ability of operators to respond to them. These distinctions demonstrate that legal compliance and ethical responsibility are not necessarily the same thing.
+
+Applying the ASME Fundamental Canons helps clarify the ethical responsibilities of the engineers involved. Canon 1 emphasizes using engineering knowledge to enhance human welfare, while Canon 4 emphasizes faithful service to employers and clients. In this situation, these principles came into conflict. Engineers may have faced pressure to meet deadlines, reduce costs, and satisfy company expectations. However, public safety should have taken precedence over employer loyalty. Engineers should not approve a design that they believe presents unacceptable risks to the public, regardless of the potential consequences to the company.
+
+I believe Boeing's certification engineers should have raised their concerns and refused to approve MCAS until its safety risks were adequately addressed. Practical constraints, including corporate pressure, limited authority, and concerns about professional consequences, may help explain why individual engineers did not challenge decisions. However, these circumstances do not eliminate their ethical responsibilities. Engineers still have an obligation to communicate safety concerns, request additional testing, and escalate issues when necessary.
+
+There were several ways this crisis could have been avoided. Boeing could have implemented additional sensor safeguards, provided pilots with adequate information and training, and conducted more comprehensive testing of MCAS under potential failure conditions. The FAA could also have maintained greater independence throughout the certification process rather than relying so heavily on manufacturer oversight. More broadly, engineering organizations should create environments where employees feel comfortable questioning decisions and raising safety concerns without fear of professional retaliation.
+
+Ultimately, the Boeing 737 MAX crisis demonstrates that engineering ethics must extend beyond designing products that meet technical requirements. Engineers have a responsibility to consider the people who depend on their designs and recognize the potential consequences of their decisions. Public safety must remain the highest priority, even when it conflicts with financial interests, deadlines, or organizational expectations. This case reinforces that ethical engineering requires not only technical competence but also honesty, transparency, and the willingness to speak up when something is wrong.
+
+### References
+- Luegenbiehl, Clancy. *Global Engineering Ethics*. Butterworth-Heinemann, 2017.
+- National Transportation Safety Board. *Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance*. 2019.
+- U.S. Department of Transportation, Office of Inspector General. *Timeline of Activities Leading to the Certification of the Boeing 737 MAX 8 Aircraft and Actions Taken After the October 2018 Lion Air Accident*. 2020.
+- MAE4300, Engineers and Society. Weeks 7–9 lecture materials, Cornell University, 2026.
